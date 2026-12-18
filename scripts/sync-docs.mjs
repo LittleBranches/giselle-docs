@@ -17,6 +17,13 @@ import { cpSync, existsSync, mkdirSync, rmSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// The sibling docs are private until the checks before going public are done.
+// Refuse to copy them on Vercel, so a deploy can never carry them.
+if (process.env.VERCEL) {
+  console.error('sync-docs: refusing to copy private docs on Vercel. Build locally until the public-release checks are done.');
+  process.exit(1);
+}
+
 const siteDir = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const SIBLINGS = ['giselle-mui', 'giselle-sections-sdk', 'giselle-ui'];
 const target = join(siteDir, '.synced-docs');

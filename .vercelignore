@@ -1,0 +1,2 @@
+# Never upload the copied sibling docs: they are private until the public-release checks are done.
+.synced-docs

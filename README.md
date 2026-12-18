@@ -39,3 +39,7 @@ GIT_USER=<Your GitHub username> yarn deploy
 ```
 
 If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+
+## Not for deploying yet
+
+`npm start` and `npm run build` first copy the sibling repositories' docs into `.synced-docs/` (see `scripts/sync-docs.mjs`). Some of those repositories are private, so the built site is for reading on your own computer. Do not deploy it. The copy step refuses to run on Vercel and `.vercelignore` keeps `.synced-docs` out of any upload. Remove both guards only when the checks before going public are done.
