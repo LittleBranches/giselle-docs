@@ -48,7 +48,7 @@ const config: Config = {
       '@docusaurus/plugin-content-docs',
       {
         id: 'giselle-mui',
-        path: '../giselle-mui/docs',
+        path: './.synced-docs/giselle-mui',
         routeBasePath: 'giselle-mui',
         sidebarPath: './sidebars.ts',
         editUrl: 'https://github.com/AlexRebula/giselle-docs/edit/main/',
@@ -58,7 +58,7 @@ const config: Config = {
       '@docusaurus/plugin-content-docs',
       {
         id: 'giselle-sections-sdk',
-        path: '../giselle-sections-sdk/docs',
+        path: './.synced-docs/giselle-sections-sdk',
         routeBasePath: 'giselle-sections-sdk',
         sidebarPath: './sidebars.ts',
         editUrl: 'https://github.com/AlexRebula/giselle-docs/edit/main/',
@@ -68,7 +68,7 @@ const config: Config = {
       '@docusaurus/plugin-content-docs',
       {
         id: 'giselle-ui',
-        path: '../giselle-ui/docs',
+        path: './.synced-docs/giselle-ui',
         routeBasePath: 'giselle-ui',
         sidebarPath: './sidebars.ts',
         editUrl: 'https://github.com/AlexRebula/giselle-docs/edit/main/',

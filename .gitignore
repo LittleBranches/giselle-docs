@@ -6,6 +6,7 @@
 
 # Generated files
 .docusaurus
+/.synced-docs
 .cache-loader
 
 # Misc
