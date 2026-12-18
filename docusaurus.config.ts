@@ -51,7 +51,7 @@ const config: Config = {
         path: './.synced-docs/giselle-mui',
         routeBasePath: 'giselle-mui',
         sidebarPath: './sidebars.ts',
-        editUrl: 'https://github.com/AlexRebula/giselle-docs/edit/main/',
+        editUrl: 'https://github.com/LittleBranches/giselle-docs/edit/main/',
       } satisfies Plugin.PluginOptions,
     ],
     [
@@ -61,7 +61,7 @@ const config: Config = {
         path: './.synced-docs/giselle-sections-sdk',
         routeBasePath: 'giselle-sections-sdk',
         sidebarPath: './sidebars.ts',
-        editUrl: 'https://github.com/AlexRebula/giselle-docs/edit/main/',
+        editUrl: 'https://github.com/LittleBranches/giselle-docs/edit/main/',
       } satisfies Plugin.PluginOptions,
     ],
     [
@@ -71,7 +71,7 @@ const config: Config = {
         path: './.synced-docs/giselle-ui',
         routeBasePath: 'giselle-ui',
         sidebarPath: './sidebars.ts',
-        editUrl: 'https://github.com/AlexRebula/giselle-docs/edit/main/',
+        editUrl: 'https://github.com/LittleBranches/giselle-docs/edit/main/',
       } satisfies Plugin.PluginOptions,
     ],
   ],
@@ -111,7 +111,7 @@ const config: Config = {
           label: 'giselle-ui',
         },
         {
-          href: 'https://github.com/AlexRebula/giselle-docs',
+          href: 'https://github.com/LittleBranches/giselle-docs',
           label: 'GitHub',
           position: 'right',
         },
@@ -135,21 +135,8 @@ const config: Config = {
             { label: 'GitHub', href: 'https://github.com/AlexRebula' },
           ],
         },
-        {
-          title: 'More',
-          items: [
-            {
-              label: 'Blog',
-              to: '/blog',
-            },
-            {
-              label: 'GitHub',
-              href: 'https://github.com/facebook/docusaurus',
-            },
-          ],
-        },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Little Branches. Built with Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,
